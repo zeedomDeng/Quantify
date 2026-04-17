@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+akshare
+pandas
+numpy
+pydantic
+python-dateutil
